@@ -1,40 +1,36 @@
-# FACTSTX Multipage Website
+# FACTSTX Specialist Accounting Website
 
-A responsive static website for Farier Accounting, Credit and Tax Services.
+A responsive static multipage website repositioning FACTSTX as a specialist accounting and financial advisory firm for cannabis, hemp, CBD and other regulated or emerging businesses.
 
-## Included pages
+## Core pages
 
 - Home
-- About Us
-- Our Team
-- Accounting Services
-- Accounts Payable
-- Accounts Receivable
-- Bank Reconciliation
-- Bookkeeping
-- Cash Flow & Forecasting
-- Credit Building & Repair
-- Tax Services
-- Individual Tax Pricing
-- Business Tax Pricing
-- Contact Us
+- Industries
+- Services Overview
+- Specialized Bookkeeping
+- Tax Planning & Compliance
+- Fractional CFO Advisory
+- Inventory & Cost Accounting
+- AP, AR & Cash Operations
+- Financial Cleanup & Controls
+- About
+- Team
+- Resources
+- Contact
 
-The former placeholder pages for CFO Services, Blog, Ebook, Speaker, Privacy and Terms have been removed from the build and from all navigation, footer and related-service links.
+Legacy URLs for individual tax, business tax and credit repair are retained but repositioned so existing links do not lead to conflicting old messaging.
 
-## Branding
-
-The site uses the official FACTSTX logo supplied by the client at `assets/images/factstx-logo.png`.
-
-## Running locally
-
-Open `index.html` directly, or serve the folder with any static web server. For example:
+## Run locally
 
 ```bash
 python3 -m http.server 8000
 ```
 
-Then visit `http://localhost:8000`.
+Then open `http://localhost:8000`.
 
-## Contact form
+## Before launch
 
-The contact form is backend-free and prepares an email to `info@factstx.com` using the visitor's default email application. Connect it to a form provider or server endpoint before launch if direct in-browser submission is required.
+- Confirm the client’s exact service scope, credentials and cannabis-industry experience before adding claims.
+- Connect the contact and newsletter forms to a production form/email provider.
+- Replace branded team initials only when approved staff photographs are available.
+- Review all legal, tax and compliance wording with the appropriate licensed professional.
